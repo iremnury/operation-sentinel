@@ -39,6 +39,8 @@ jupyter lab sentinel.ipynb
 
 ## Credits
 
-Boğaziçi University · CMPE 343 · Group 09 · Fall 2026
+## Credits
 
-The notebook is a three-person team project. İremnur Yıldız worked on Task 3A and 3B, including categorical and continuous classification, posterior calculations and the held-out comparison.
+İremnur Yıldız, Ceren Öztan and Yiğit Özel · Boğaziçi University · CMPE 343 · Fall 2026
+
+İremnur implemented the Categorical and Gaussian Naive Bayes classifiers for Tasks 3A and 3B, including posterior probability calculations, Laplace smoothing and model performance evaluation.
