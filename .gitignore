@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.vscode/
+.idea/
+*.zip
+*.pdf
+/Datasets/
+.ipynb_checkpoints/
